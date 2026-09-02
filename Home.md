@@ -20,9 +20,9 @@ O objetivo do jogador será encontrar os itens espalhados pela casa e utilizá-l
 
 Os principais itens necessários serão:
 
-- Chave;
-- Martelo;
-- Código de segurança.
+- Chave
+- Martelo
+- Código de segurança
 
 O jogador deverá explorar diferentes ambientes da casa para encontrar esses itens enquanto evita Beetlejuice.
 
