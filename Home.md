@@ -14,17 +14,16 @@ O jogador assumirá o papel de uma pessoa interessada em comprar uma casa. Ao en
 
 Beetlejuice será o principal inimigo do jogo e ficará circulando pela casa. Caso encontre o jogador, irá persegui-lo. Se conseguir alcançá-lo, o jogador perderá uma de suas chances.
 
-Para escapar da casa, será necessário explorar os ambientes e encontrar os objetos necessários para liberar a saída.
+Para escapar da casa, será necessário explorar os ambientes e encontrar as chaves necessárias para liberar a saída.
 
 ## Objetivo principal
 
 O objetivo do jogador será encontrar os itens espalhados pela casa e utilizá-los para conseguir escapar pela saída localizada na cozinha.
 
-Os principais itens necessários serão:
+Os principais itens necessários será:
 
-- Chave
-- Martelo
-- Código de segurança
+- Chaves(vermelha, verde e azul)
+
 
 O jogador deverá explorar diferentes ambientes da casa para encontrar esses itens enquanto evita Beetlejuice.
 
