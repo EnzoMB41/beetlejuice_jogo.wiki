@@ -1,3 +1,5 @@
+wiki do jogo ( prototipo)
+
 # 1. Conceito do Jogo
 
 ## Introdução
