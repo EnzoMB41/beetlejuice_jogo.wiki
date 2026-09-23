@@ -1,4 +1,4 @@
-# wiki do jogo ( prototipo)
+# wiki do jogo (atualizado)
 
 # 1. Conceito do Jogo
 
