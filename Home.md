@@ -25,7 +25,7 @@ Os principais itens necessários será:
 - Chaves(vermelha, verde e azul)
 
 
-O jogador deverá explorar diferentes ambientes da casa para encontrar esses itens enquanto evita Beetlejuice.
+O jogador deverá explorar diferentes ambientes da casa para encontrar essas chaves enquanto evita Beetlejuice.
 
 ## Estilo de jogo
 
